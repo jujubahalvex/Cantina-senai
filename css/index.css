@@ -1,0 +1,59 @@
+main{
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+section{
+    margin-bottom: 2rem;
+    background-color: rgb(214, 214, 214);
+    padding: 2rem;
+    border-radius: 8px ;
+    box-shadow: 0px 4px 8px rgb(231, 109, 109);
+}
+
+section h2 {
+    text-align: center;
+    color: rgb(247, 247, 247);
+    margin-bottom: 1.5rem;
+}
+
+section p {
+    text-align: center;
+}
+.btn{
+    display: inline-block;
+    background-color: brown;
+    color:azure;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    transition: backgroun-color 0.3s, ease transform 0.2s ease;
+}
+
+.btn:hover{
+    background-color: aqua;
+    transform: translate(-2px);
+}
+
+.slogan-content{
+    text-align: center;
+    background: url(../imagens/image.jpg) no-repeat center center/cover;
+    
+}
+
+.slogan h2{
+    font-size: 3.5rem;
+}
+
+.sobre{
+    text-align: center;
+}
+.foto-cantina{
+    max-width: 1000px;
+    width: 70%;
+    height: 70%;
+}
