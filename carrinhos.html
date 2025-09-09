@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Carrinho</title>
     <link rel="stylesheet" href="css/base.css">
+     <link rel="stylesheet" href="css/carinho.css">
 </head>
     
 <body>
@@ -19,11 +20,25 @@
         </nav>
 
     </header>
+    <main>
+        <section class="card-section">
+            <h2>Meu pedido</h2>
+                <div id="card-itens-container">
+                    <p>Seu carrinho está vazio</p>
+                </div>
+                <div class="card-total">
+                    <h3>Total: <span id="card-total-value">R$0,00</span></h3>
+                </div>
+                <button id="limpar-pedido" class="btn">Limpar pedido</button>
+                <button id="check-btn" class="btn">Finalizar pedido via Whatsapp</button>
+        </section>
+    </main>
     
-<footer class="main-footer">
+    <footer class="main-footer">
     <p> Desenvolvido por belos e maravilhosos programadores de DEV no SENAI 2-A</p>
+    </footer>
+    <script src="js/script.js"></script>
 
-</footer>
     
       </body>
 </html>
